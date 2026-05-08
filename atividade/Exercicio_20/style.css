@@ -1,0 +1,50 @@
+body {
+font-family: Arial;
+margin: 0;
+}
+
+header {
+background: #333;
+padding: 15px;
+}
+
+nav a {
+color: white;
+margin: 10px;
+text-decoration: none;
+}
+
+.apresentacao {
+text-align: center;
+padding: 50px;
+background: #f4f4f4;
+}
+
+.projetos {
+display: flex;
+gap: 20px;
+justify-content: center;
+padding: 20px;
+}
+
+.card {
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+form {
+width: 300px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+button {
+padding: 10px;
+background: blue;
+color: white;
+border: none;
+}

@@ -1,0 +1,19 @@
+.produtos {
+display: flex;
+justify-content: center;
+}
+
+.card {
+width: 250px;
+padding: 20px;
+background: white;
+text-align: center;
+border-radius: 10px;
+}
+
+button {
+padding: 10px;
+background: green;
+color: white;
+border: none;
+}
